@@ -1,0 +1,16 @@
+# No external dependencies required
+# EnvSync uses only Python standard library (3.8+)
+
+# Standard library modules used:
+# - argparse (CLI interface)
+# - pathlib (file path handling)
+# - json (schema validation, data storage)
+# - re (regex parsing)
+# - hashlib (file checksums)
+# - difflib (diff generation)
+# - dataclasses (data structures)
+# - tempfile (testing)
+# - unittest (testing)
+# - typing (type hints)
+# - datetime (timestamps)
+# - sys, os (system operations)
